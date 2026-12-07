@@ -60,7 +60,9 @@ Implement an object-oriented version of Crowther's Adventure game using the clas
 
 ## Understanding
 
-Download the starter code along with a few versions of the game data:
+[Download the starter code](https://github.com/minprog/adventure/raw/2022/steps/adventure.zip), unzip and open in your editor.
+
+<!--Download the starter code along with a few versions of the game data:
 
     $ cd ~/problems
     $ curl -LO https://github.com/minprog/adventure/raw/2022/steps/adventure.zip
@@ -68,7 +70,7 @@ Download the starter code along with a few versions of the game data:
     $ rm adventure.zip
     $ cd adventure
     $ ls
-    adventure.py  data/
+    adventure.py  data/-->
 
 ### Game data
 
